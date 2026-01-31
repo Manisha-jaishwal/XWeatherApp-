@@ -50,7 +50,7 @@ export default function WeatherApp() {
         <button onClick={handleSearch}>Search</button>
       </div>
 
-      {loading && <p>Loading data…</p>}
+      {loading && <p>Loading data...</p>}
 
       {weather && (
         <div className="weather-cards">
